@@ -14,7 +14,9 @@ export default function Logo({ href = '/', className = '' }: LogoProps) {
             </div>
             <div className="flex flex-col text-left">
                 <span className="text-sm font-semibold tracking-wider leading-none text-neutral-950 uppercase">
-                    Abhijit Das
+                    Lelin Artistry
+                </span>
+                <span className="text-[9px] uppercase tracking-[0.28em] font-medium text-neutral-400 mt-1">
                 </span>
                 <span className="text-[9px] uppercase tracking-[0.28em] font-medium text-neutral-400 mt-1">
                     Photography

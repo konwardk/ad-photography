@@ -32,7 +32,7 @@
         @viteReactRefresh
         @vite(['resources/css/app.css', 'resources/js/app.tsx', "resources/js/pages/{$page['component']}.tsx"])
         <x-inertia::head>
-            <title>{{ config('app.name', 'AD Photography') }}</title>
+            <title>{{ config('app.name', 'Lelin Artistry Photography') }}</title>
         </x-inertia::head>
     </head>
     <body class="font-sans antialiased">

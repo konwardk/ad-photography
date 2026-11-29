@@ -13,7 +13,7 @@ return [
     |
     */
 
-    'name' => env('APP_NAME', 'AD Photography'),
+    'name' => env('APP_NAME', 'Lelin Artistry Photography'),
 
     /*
     |--------------------------------------------------------------------------

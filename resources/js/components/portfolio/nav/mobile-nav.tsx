@@ -70,7 +70,7 @@ export default function MobileNav() {
                         <div className="flex items-center justify-between p-6 border-b border-neutral-100 shrink-0">
                             <div className="flex flex-col">
                                 <span className="text-base font-semibold tracking-wider leading-none text-neutral-950 uppercase">
-                                    Abhijit Das
+                                    Lelin Artistry
                                 </span>
                                 <span className="text-[9px] uppercase tracking-[0.28em] font-medium text-neutral-400 mt-1">
                                     Photography
@@ -109,7 +109,7 @@ export default function MobileNav() {
                         {/* Footer pinned to bottom */}
                         <div className="shrink-0 border-t border-neutral-100 p-6">
                             <p className="text-xs text-neutral-400 tracking-wider uppercase font-medium">
-                                &copy; 2026 Abhijit Das Photography
+                                &copy; 2026 Lelin Artistry Photography
                             </p>
                         </div>
                     </div>

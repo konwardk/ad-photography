@@ -5,19 +5,19 @@ import { Mail, MapPin, Clock, Copy, Check, Send, Sparkles } from 'lucide-react';
 
 const IMAGES = [
     {
-        src: '/images/bird1.jpg',
-        title: 'Avian Solitude',
-        location: 'Assam Wildlife Reserve'
+        src: '/images/img1.jpg',
+        title: 'Passion',
+        location: 'Digital Camera'
     },
     {
-        src: '/images/rhino1.jpg',
-        title: 'The Great One-Horned',
-        location: 'Kaziranga National Park'
+        src: '/images/img2.jpg',
+        title: 'Tower in Paris, France',
+        location: 'eiffel tower'
     },
     {
-        src: '/images/elephant.jpg',
+        src: '/images/img3.jpg',
         title: 'Gentle Giants',
-        location: 'Eastern Foothills'
+        location: 'Micky Mouse'
     }
 ];
 
@@ -40,7 +40,7 @@ export default function Contact() {
     });
     const [submitted, setSubmitted] = useState(false);
 
-    const emailAddress = 'abhijitdas.photo@gmail.com';
+    const emailAddress = 'lelinartistry@gmail.com';
 
     useEffect(() => {
         const interval = setInterval(() => {
@@ -275,7 +275,7 @@ export default function Contact() {
                                         &ldquo;Every frame carries a narrative of stillness, patience, and untamed beauty.&rdquo;
                                     </p>
                                     <span className="text-[10px] uppercase tracking-[0.2em] text-neutral-400 mt-2 block font-medium">
-                                        Abhijit Das Photography
+                                        Lelin Artistry Photography
                                     </span>
                                 </div>
                             </div>

@@ -12,17 +12,19 @@ export default function Footer() {
                     {/* Brand */}
                     <div className="group flex flex-col items-center md:items-start cursor-default">
                         <span className="text-lg leading-none font-semibold tracking-wider text-neutral-900 uppercase">
-                            Abhijit Das
+                            Lelin Artistry
+                        </span>
+                        <span className="text-[9px] uppercase tracking-[0.28em] font-medium text-neutral-400 mt-1">
                         </span>
                         <span className="mt-1.5 text-[9px] font-medium tracking-[0.3em] text-neutral-400 uppercase">
-                            Fine Art & Documentary Photography
+                            Photography
                         </span>
                     </div>
 
                     {/* Copyright & Credits */}
                     <div className="flex flex-col items-center md:items-center gap-1 text-xs text-neutral-500">
                         <p>
-                            &copy; {new Date().getFullYear()} Abhijit Das. All rights reserved.
+                            &copy; {new Date().getFullYear()} Lelin Artistry Photography. All rights reserved.
                         </p>
                         <p className="text-[11px] text-neutral-400">
                             Crafted by{' '}
@@ -41,7 +43,7 @@ export default function Footer() {
                     <div className="flex items-center gap-5">
                         <div className="flex items-center gap-3 text-neutral-500">
                             <a
-                                href="https://instagram.com"
+                                href="https://www.instagram.com/lelin.nova?lqvp=cmJzdnZ6d3RmOW9p"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="size-9 rounded-full border border-neutral-200 flex items-center justify-center transition-all duration-300 hover:border-neutral-900 hover:bg-neutral-900 hover:text-white"
@@ -50,7 +52,7 @@ export default function Footer() {
                                 <Instagram className="size-4" />
                             </a>
                             <a
-                                href="https://facebook.com"
+                                href="https://www.facebook.com/share/1DogtXUJzJ/"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="size-9 rounded-full border border-neutral-200 flex items-center justify-center transition-all duration-300 hover:border-neutral-900 hover:bg-neutral-900 hover:text-white"
@@ -58,7 +60,7 @@ export default function Footer() {
                             >
                                 <Facebook className="size-4" />
                             </a>
-                            <a
+                            {/* <a
                                 href="https://linkedin.com"
                                 target="_blank"
                                 rel="noopener noreferrer"
@@ -66,7 +68,7 @@ export default function Footer() {
                                 aria-label="LinkedIn"
                             >
                                 <Linkedin className="size-4" />
-                            </a>
+                            </a> */}
                         </div>
 
                         <button
